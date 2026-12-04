@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dehbykiads23y"
+path="res://.godot/imported/It's A Lonely Night (Ambient, Faded).ogg-d645037c831859d7d8f6c6357c3b36e1.oggvorbisstr"
+
+[deps]
+
+source_file="res://OGG/It's A Lonely Night (Ambient, Faded).ogg"
+dest_files=["res://.godot/imported/It's A Lonely Night (Ambient, Faded).ogg-d645037c831859d7d8f6c6357c3b36e1.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

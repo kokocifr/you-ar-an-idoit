@@ -1,0 +1,145 @@
+[gd_scene format=3 uid="uid://dpvnta6w8t8ws"]
+
+[ext_resource type="Script" uid="uid://dvx4bv7x25agp" path="res://scripts/game.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/background.tscn" id="2"]
+[ext_resource type="Script" uid="uid://c8pjwsxs2podp" path="res://scripts/visual_effects.gd" id="3"]
+[ext_resource type="AudioStream" uid="uid://descwa5n1brb" path="res://You_Are_An_Idiot_Loop.mp3" id="4"]
+[ext_resource type="Script" uid="uid://bxabocvwuwo4v" path="res://scripts/music_player.gd" id="5"]
+[ext_resource type="Script" uid="uid://boujp62yg23fb" path="res://scripts/effects_manager.gd" id="7"]
+[ext_resource type="PackedScene" path="res://scenes/objects/block.tscn" id="7_tipki"]
+[ext_resource type="PackedScene" path="res://scenes/objects/spike.tscn" id="8_85g3d"]
+[ext_resource type="FontFile" path="res://addons/phantom_camera/fonts/Nunito-Black.ttf" id="9_font"]
+[ext_resource type="Script" path="res://scripts/main_menu.gd" id="10_menu"]
+[ext_resource type="Script" path="res://scripts/menu_transition.gd" id="11_transition"]
+
+[node name="Game" type="Node2D" unique_id=789357986]
+script = ExtResource("1")
+
+[node name="EffectsManager" type="Node" parent="." unique_id=1061205278]
+script = ExtResource("7")
+global_intensity_multiplier = 0.8
+global_glitch_frequency = 0.2
+global_animation_speed = 0.75
+maximum_simultaneous_glitch_events = 64
+global_effect_preset = 5
+shared_pattern_scale = 32.0
+shared_pattern_spacing = 0.4
+shared_pattern_thickness = 0.055
+shared_pattern_rotation = 180.0
+shared_pattern_rotation_speed = 23.0
+shared_inactive_opacity = 0.8
+shared_outline_width = 1.5
+shared_outline_color = Color(1, 1, 1, 1)
+permanent_pattern_speed = 0.17
+permanent_surface_color = Color(0, 0, 0, 1)
+permanent_pattern_color = Color(0.48570347, 0.48570353, 0.48570347, 1)
+group_a_surface_color = Color(0.1331965, 0.13319638, 0.13319638, 1)
+group_a_pattern_color = Color(0.59628725, 0.58116853, 0.5811605, 1)
+group_b_surface_color = Color(0.3403395, 0.34033927, 0.3403393, 1)
+group_b_pattern_color = Color(0.74558026, 0.7455802, 0.7455802, 1)
+shared_glitch_cycle_length = 30.0
+shared_glitch_duration = 2.0
+shared_glitch_intensity = 3.0
+shared_glitch_brightness = 3.0
+shared_glitch_displacement = 20.0
+tearing_intensity = 3.0
+
+[node name="Background" parent="." unique_id=858313253 instance=ExtResource("2")]
+stripe_spacing = 0.19
+line_thickness = 0.018
+movement_speed = 1.0
+randomness_intensity = 1.0
+curvature_intensity = 0.08
+transition_smoothness = 10.0
+secondary_line_amount = 0.5
+
+[node name="LevelRoot" type="Node2D" parent="." unique_id=1930852847]
+
+[node name="Effects" type="Node2D" parent="." unique_id=1524443668]
+
+[node name="VisualEffects" type="Node2D" parent="." unique_id=605714493]
+z_index = 30
+script = ExtResource("3")
+random_glitch_chance = 0.3
+toggle_effect_duration = 0.2
+death_effect_duration = 0.3
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1794547714]
+stream = ExtResource("4")
+volume_db = -6.0
+script = ExtResource("5")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=885391456]
+
+[node name="HUD" type="Label" parent="UI" unique_id=1678374061]
+offset_left = 24.0
+offset_top = 18.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("9_font")
+theme_override_font_sizes/font_size = 22
+
+[node name="MenuLayer" type="CanvasLayer" parent="." unique_id=1849012277]
+	layer = 100
+
+[node name="MainMenu" type="Control" parent="MenuLayer" unique_id=1849012278]
+	layout_mode = 3
+	anchors_preset = 15
+	anchor_right = 1.0
+	anchor_bottom = 1.0
+	grow_horizontal = 2
+	grow_vertical = 2
+	script = ExtResource("10_menu")
+
+[node name="TransitionLayer" type="CanvasLayer" parent="."]
+layer = 200
+
+[node name="MenuTransition" type="Control" parent="TransitionLayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+visible = false
+script = ExtResource("11_transition")
+
+[node name="Block" parent="." unique_id=328894769 instance=ExtResource("7_tipki")]
+position = Vector2(232, -392)
+pattern_spacing = 0.24
+effect_sync_group = "GROUP_A"
+
+[node name="Spike" parent="." unique_id=1657508187 instance=ExtResource("8_85g3d")]
+position = Vector2(356, -416)
+spike_type = 1
+pattern_spacing = 0.24
+effect_sync_group = "PERMANENT"
+
+[node name="Spike2" parent="." unique_id=484752409 instance=ExtResource("8_85g3d")]
+position = Vector2(276, -472)
+spike_type = 1
+toggle_group = 1
+pattern_spacing = 0.24
+effect_sync_group = "PERMANENT"
+
+[node name="Spike3" parent="." unique_id=1921467425 instance=ExtResource("8_85g3d")]
+position = Vector2(268, -536)
+pattern_spacing = 0.24
+effect_sync_group = "PERMANENT"
+
+[node name="Block2" parent="." unique_id=1256139254 instance=ExtResource("7_tipki")]
+position = Vector2(248, -448)
+platform_type = 2
+pattern_scale = 11.5
+pattern_spacing = 0.24
+effect_sync_group = "GROUP_A"
+
+[node name="Block3" parent="." unique_id=746000225 instance=ExtResource("7_tipki")]
+position = Vector2(240, -512)
+platform_type = 0
+pattern_spacing = 0.24
+effect_sync_group = "GROUP_A"
+
+[node name="Block4" parent="." unique_id=246582398 instance=ExtResource("7_tipki")]
+position = Vector2(328, -392)
+effect_sync_group = "GROUP_A"

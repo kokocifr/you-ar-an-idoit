@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dkwonsbjy1sem"
+path="res://.godot/imported/Creeping Dread (Ambient, Faded).ogg-42c1a20a01e8ca669a21cce6b043c9ae.oggvorbisstr"
+
+[deps]
+
+source_file="res://OGG/Creeping Dread (Ambient, Faded).ogg"
+dest_files=["res://.godot/imported/Creeping Dread (Ambient, Faded).ogg-42c1a20a01e8ca669a21cce6b043c9ae.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

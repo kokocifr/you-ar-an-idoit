@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://u2vnfx2rx7k"]
+
+[ext_resource type="PackedScene" path="res://scenes/gameplay/level_base.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/player/player_spawn.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/objects/block.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/objects/spike.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/objects/finish.tscn" id="5"]
+
+[node name="Level01" unique_id=1541449762 instance=ExtResource("1")]
+position = Vector2(-14, 24)
+
+[node name="PlayerSpawn" parent="." index="0" unique_id=901707988 instance=ExtResource("2")]
+position = Vector2(396, 345)
+
+[node name="Ground" parent="." index="1" unique_id=2124439522 instance=ExtResource("3")]
+position = Vector2(564, 616)
+scale = Vector2(11.46, 1)
+platform_type = 0
+toggle_group = 1
+solid_when_active = false
+surface_color = Color(0, 0, 0, 1)
+pattern_color = Color(1, 1, 1, 1)
+pattern_scale = 32.0
+pattern_spacing = 0.7100000000000001
+effect_sync_group = "PERMANENT"
+
+[node name="PlatformA4" parent="." index="2" unique_id=1945269394 instance=ExtResource("3")]
+position = Vector2(64, 464)
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="PlatformA2" parent="." index="3" unique_id=1997909841 instance=ExtResource("3")]
+position = Vector2(28, 524)
+rotation = 1.5707964
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="PlatformA3" parent="." index="4" unique_id=1279606031 instance=ExtResource("3")]
+position = Vector2(100, 524)
+rotation = 1.5707964
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="PlatformB" parent="." index="5" unique_id=879557399 instance=ExtResource("3")]
+position = Vector2(732, 500)
+scale = Vector2(8, 1)
+platform_type = 0
+toggle_group = 1
+pattern_type = 1
+surface_color = Color(0, 0, 0, 1)
+pattern_color = Color(0.6052743, 0.6052743, 0.6052743, 1)
+pattern_scale = 19.5
+pattern_spacing = 0.8300000000000001
+pattern_thickness = 0.3
+pattern_opacity = 1.0
+movement_speed = 2.0
+minimum_interval = 8.2
+maximum_interval = 15.3
+glitch_probability = 0.1
+minimum_duration = 0.18
+maximum_duration = 0.5
+glitch_intensity = 0.9
+rapid_alternation_enabled = false
+effect_sync_group = "PERMANENT"
+
+[node name="SpikePermanent" parent="." index="6" unique_id=904320527 instance=ExtResource("4")]
+position = Vector2(472, 472)
+rotation = 6.2831855
+effect_sync_group = "PERMANENT"
+
+[node name="SpikePermanent3" parent="." index="7" unique_id=924542807 instance=ExtResource("4")]
+position = Vector2(368, 476)
+rotation = 6.2831855
+effect_sync_group = "PERMANENT"
+
+[node name="SpikePermanent2" parent="." index="8" unique_id=1384474300 instance=ExtResource("4")]
+position = Vector2(168, 592)
+toggle_group = 1
+effect_sync_group = "PERMANENT"
+
+[node name="Finish" parent="." index="9" unique_id=258885769 instance=ExtResource("5")]
+position = Vector2(63, 480)
+rotation = 1.5707964
+scale = Vector2(0.5, 0.5)
+
+[node name="VisualDecor" type="Node2D" parent="." index="10" unique_id=347398028]
+z_index = 1
+position = Vector2(-537, -103)
+scale = Vector2(1.2533721, 1.2533721)
+
+[node name="Block" parent="." index="11" unique_id=1143027523 instance=ExtResource("3")]
+position = Vector2(484, 384)
+pattern_scale = 32.0
+pattern_spacing = 0.30000000000000004
+movement_speed = 2.05
+effect_sync_group = "GROUP_A"
+
+[node name="Block2" parent="." index="12" unique_id=39944845 instance=ExtResource("3")]
+position = Vector2(620, 384)
+platform_type = 0
+effect_sync_group = "PERMANENT"

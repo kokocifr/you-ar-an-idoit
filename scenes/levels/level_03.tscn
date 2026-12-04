@@ -1,0 +1,229 @@
+[gd_scene format=3 uid="uid://c5ore6nioob7"]
+
+[ext_resource type="PackedScene" path="res://scenes/gameplay/level_base.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/player/player_spawn.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/objects/block.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/objects/spike.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/objects/finish.tscn" id="6"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_urpiv"]
+friction = 0.0
+
+[node name="Level03" unique_id=2096063075 instance=ExtResource("1")]
+
+[node name="PlayerSpawn" parent="." index="0" unique_id=1637253450 instance=ExtResource("2")]
+position = Vector2(55, 560)
+
+[node name="Ground" parent="." index="1" unique_id=537456407 instance=ExtResource("3")]
+position = Vector2(540, 600)
+scale = Vector2(11.46, 1)
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Ground8" parent="." index="2" unique_id=122120163 instance=ExtResource("3")]
+position = Vector2(548, 12)
+scale = Vector2(11.46, 1)
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Ground2" parent="." index="3" unique_id=569209358 instance=ExtResource("3")]
+position = Vector2(688, 648)
+rotation = 1.5707964
+scale = Vector2(11.46, 1)
+physics_material_override = SubResource("PhysicsMaterial_urpiv")
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Ground4" parent="." index="4" unique_id=1034793815 instance=ExtResource("3")]
+position = Vector2(500, -116)
+rotation = 1.5707964
+scale = Vector2(11.46, 1)
+physics_material_override = SubResource("PhysicsMaterial_urpiv")
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Ground7" parent="." index="5" unique_id=1134980905 instance=ExtResource("3")]
+position = Vector2(396, -172)
+rotation = 1.5707964
+scale = Vector2(11.46, 1)
+physics_material_override = SubResource("PhysicsMaterial_urpiv")
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Ground10" parent="." index="6" unique_id=1865224167 instance=ExtResource("3")]
+position = Vector2(344, 616)
+rotation = 1.5707964
+scale = Vector2(11.46, 1)
+physics_material_override = SubResource("PhysicsMaterial_urpiv")
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Ground11" parent="." index="7" unique_id=261814612 instance=ExtResource("3")]
+position = Vector2(176, -612)
+rotation = 1.5707964
+scale = Vector2(11.46, 1)
+physics_material_override = SubResource("PhysicsMaterial_urpiv")
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Ground5" parent="." index="8" unique_id=1843653172 instance=ExtResource("3")]
+position = Vector2(448, 632)
+rotation = 1.5707964
+scale = Vector2(11.46, 1)
+physics_material_override = SubResource("PhysicsMaterial_urpiv")
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Jump9" parent="Ground5" index="4" unique_id=636748482 instance=ExtResource("3")]
+position = Vector2(744, 60)
+scale = Vector2(0.5, 1)
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Ground6" parent="." index="9" unique_id=244802491 instance=ExtResource("3")]
+position = Vector2(116, 616)
+rotation = 1.5707964
+scale = Vector2(11.46, 1)
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Ground9" parent="." index="10" unique_id=451510011 instance=ExtResource("3")]
+position = Vector2(12, -240)
+rotation = 1.5707964
+scale = Vector2(11.46, 1)
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Ground3" parent="." index="11" unique_id=1613856816 instance=ExtResource("3")]
+position = Vector2(688, -508)
+rotation = 1.5707964
+scale = Vector2(11.46, 1)
+physics_material_override = SubResource("PhysicsMaterial_urpiv")
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Jump1" parent="." index="12" unique_id=734709537 instance=ExtResource("3")]
+position = Vector2(148, 508)
+scale = Vector2(0.4, 1)
+effect_sync_group = "GROUP_B"
+
+[node name="Jump12" parent="." index="13" unique_id=222817116 instance=ExtResource("3")]
+position = Vector2(216, 508)
+platform_type = 0
+effect_sync_group = "GROUP_B"
+
+[node name="Jump12" parent="Jump12" index="4" unique_id=210041078 instance=ExtResource("3")]
+position = Vector2(92, -452)
+platform_type = 0
+effect_sync_group = "GROUP_B"
+
+[node name="Jump13" parent="Jump12" index="5" unique_id=1057106325 instance=ExtResource("3")]
+position = Vector2(-240, -600)
+platform_type = 0
+effect_sync_group = "GROUP_B"
+
+[node name="Jump7" parent="." index="14" unique_id=2021437466 instance=ExtResource("3")]
+position = Vector2(84, 508)
+scale = Vector2(0.5, 1)
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Jump8" parent="." index="15" unique_id=210110009 instance=ExtResource("3")]
+position = Vector2(-16, 412)
+scale = Vector2(0.5, 1)
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Jump9" parent="." index="16" unique_id=1419904996 instance=ExtResource("3")]
+position = Vector2(24, 316)
+scale = Vector2(0.5, 1)
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Jump9" parent="Jump9" index="4" unique_id=1216022790 instance=ExtResource("3")]
+position = Vector2(848, -232)
+scale = Vector2(0.5, 1)
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Jump10" parent="." index="17" unique_id=2008524367 instance=ExtResource("3")]
+position = Vector2(48, 156)
+scale = Vector2(0.5, 1)
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Jump16" parent="." index="18" unique_id=1976928330 instance=ExtResource("3")]
+position = Vector2(28, 64)
+scale = Vector2(0.5, 1)
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Jump11" parent="." index="19" unique_id=2007954068 instance=ExtResource("3")]
+position = Vector2(104, 64)
+scale = Vector2(0.5, 1)
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Jump2" parent="." index="20" unique_id=716953430 instance=ExtResource("3")]
+position = Vector2(396, 424)
+scale = Vector2(0.7, 1)
+platform_type = 2
+toggle_group = 1
+effect_sync_group = "GROUP_B"
+
+[node name="Jump3" parent="." index="21" unique_id=647857638 instance=ExtResource("3")]
+modulate = Color(2.6034334, 2.6034334, 2.6034334, 1)
+position = Vector2(560, 448)
+scale = Vector2(1.5, 1)
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Jump5" parent="." index="22" unique_id=948589498 instance=ExtResource("3")]
+modulate = Color(2.6034334, 2.6034334, 2.6034334, 1)
+position = Vector2(612, 348)
+scale = Vector2(1.5, 1)
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Jump6" parent="." index="23" unique_id=725198504 instance=ExtResource("3")]
+modulate = Color(2.6034334, 2.6034334, 2.6034334, 1)
+position = Vector2(580, 288)
+scale = Vector2(1.5, 1)
+platform_type = 0
+effect_sync_group = "PERMANENT"
+
+[node name="Jump4" parent="." index="24" unique_id=908724446 instance=ExtResource("3")]
+position = Vector2(792, 420)
+platform_type = 2
+toggle_group = 1
+effect_sync_group = "GROUP_B"
+
+[node name="Spike1" parent="." index="25" unique_id=2028137006 instance=ExtResource("4")]
+position = Vector2(316, 576)
+effect_sync_group = "PERMANENT"
+
+[node name="Spike2" parent="." index="26" unique_id=1410268621 instance=ExtResource("4")]
+position = Vector2(504, 576)
+effect_sync_group = "GROUP_A"
+
+[node name="Finish" parent="." index="27" unique_id=241411640 instance=ExtResource("6")]
+position = Vector2(1087, 243)
+
+[node name="Jump13" parent="." index="28" unique_id=962106362 instance=ExtResource("3")]
+position = Vector2(201, -3676)
+rotation = 1.5707964
+scale = Vector2(20, 1)
+platform_type = 0
+effect_sync_group = "GROUP_B"
+editor_grid_size = 1.0
+
+[node name="Jump14" parent="." index="29" unique_id=66558230 instance=ExtResource("3")]
+position = Vector2(148, 452)
+scale = Vector2(0.4, 1)
+effect_sync_group = "GROUP_B"
+
+[node name="Jump15" parent="." index="30" unique_id=1962899138 instance=ExtResource("3")]
+position = Vector2(840, -36)
+scale = Vector2(0.5, 1)
+platform_type = 0
+effect_sync_group = "PERMANENT"

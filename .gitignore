@@ -1,0 +1,10 @@
+
+.godot/
+build/
+export/
+*.zip
+*.mkv
+*.mp4
+*.exe
+*.pck
+*.x86_64

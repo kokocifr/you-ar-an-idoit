@@ -1,0 +1,50 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/gameplay/level_base.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/player/player_spawn.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/objects/block.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/objects/finish.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/objects/fake_block.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/objects/glitch_layout.tscn" id="7"]
+
+[node name="Level02" instance=ExtResource("1")]
+
+[node name="PlayerSpawn" parent="." instance=ExtResource("2")]
+position = Vector2(55, 560)
+
+[node name="Ground" parent="." instance=ExtResource("3")]
+position = Vector2(550, 602)
+scale = Vector2(11.46, 1)
+platform_type = 0
+
+[node name="StepA" parent="." instance=ExtResource("3")]
+position = Vector2(340, 470)
+
+[node name="StepB" parent="." instance=ExtResource("3")]
+position = Vector2(620, 350)
+toggle_group = 1
+
+[node name="Finish" parent="." instance=ExtResource("4")]
+position = Vector2(1060, 530)
+
+[node name="VisualDecor" type="Node2D" parent="."]
+z_index = 1
+
+[node name="GlitchCorridor" parent="VisualDecor" instance=ExtResource("7")]
+position = Vector2(610, 300)
+layout_style = 1
+glitch_interval = 3.4
+
+[node name="FakeBlockDisplaced" parent="VisualDecor" instance=ExtResource("6")]
+position = Vector2(610, 300)
+fake_style = 1
+movement_amplitude = 8.0
+
+[node name="FakeBlockUnstable" parent="VisualDecor" instance=ExtResource("6")]
+position = Vector2(820, 190)
+fake_style = 4
+movement_amplitude = 4.0
+
+[node name="FakeBlockCorrupted" parent="VisualDecor" instance=ExtResource("6")]
+position = Vector2(930, 470)
+fake_style = 5

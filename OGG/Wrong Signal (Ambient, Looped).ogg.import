@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dgeois2tqnlbg"
+path="res://.godot/imported/Wrong Signal (Ambient, Looped).ogg-3575dc906206bfb82eda1a720a42ab0e.oggvorbisstr"
+
+[deps]
+
+source_file="res://OGG/Wrong Signal (Ambient, Looped).ogg"
+dest_files=["res://.godot/imported/Wrong Signal (Ambient, Looped).ogg-3575dc906206bfb82eda1a720a42ab0e.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

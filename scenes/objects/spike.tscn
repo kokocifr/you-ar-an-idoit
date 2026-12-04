@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://dd2rffiajgx7x"]
+
+[ext_resource type="Script" uid="uid://dm6ir2wkyfa6u" path="res://scripts/spike.gd" id="1"]
+[ext_resource type="Script" uid="uid://cbjowvva4y31w" path="res://scripts/spike_decoration.gd" id="2"]
+[ext_resource type="Shader" uid="uid://ddifdjkhqvla5" path="res://shaders/spike_pattern.gdshader" id="3"]
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_gmlin"]
+custom_solver_bias = 0.265
+points = PackedVector2Array(10.57, 7.69, -10.62, 7.705, 0, -7.175)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dh74s"]
+shader = ExtResource("3")
+shader_parameter/pattern_type = 2
+shader_parameter/surface_color = Color(1, 1, 1, 1)
+shader_parameter/pattern_color = Color(0.72, 0.72, 0.72, 1)
+shader_parameter/pattern_scale = 8.0
+shader_parameter/pattern_spacing = 0.28
+shader_parameter/pattern_thickness = 0.08
+shader_parameter/pattern_rotation = 0.0
+shader_parameter/pattern_rotation_speed = 0.0
+shader_parameter/pattern_opacity = 0.82
+shader_parameter/animation_enabled = true
+shader_parameter/movement_direction = Vector2(0, 0)
+shader_parameter/movement_speed = 0.0
+shader_parameter/animation_speed_multiplier = 1.0
+shader_parameter/animation_phase = 0.0
+shader_parameter/brightness = 1.0
+
+[node name="Spike" type="Area2D" unique_id=5028538]
+script = ExtResource("1")
+effect_sync_group = "PERMANENT"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1144265955]
+position = Vector2(0, -1)
+scale = Vector2(2, 2)
+shape = SubResource("ConvexPolygonShape2D_gmlin")
+
+[node name="Fill" type="Polygon2D" parent="." unique_id=1226376027]
+z_index = 1
+material = SubResource("ShaderMaterial_dh74s")
+polygon = PackedVector2Array(-20, 14, 0, -14, 20, 14)
+uv = PackedVector2Array(0, 0, 1, 0, 1, 1)
+
+[node name="Outline" type="Line2D" parent="." unique_id=610198130]
+top_level = true
+z_index = -1
+points = PackedVector2Array(-20, 14, 0, -14, 20, 14, -20, 14)
+width = 2.0
+default_color = Color(0.02, 0.02, 0.02, 1)
+
+[node name="SpikeDecoration" type="Node2D" parent="." unique_id=2083988137]
+visible = false
+z_index = 2
+script = ExtResource("2")

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="IdiotVisualEffectProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/visual_effect_profile.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+preset = 1
+tearing_probability = 0.08
+fragmentation_enabled = false
+ghost_copies = 0
+flicker_probability = 0.1

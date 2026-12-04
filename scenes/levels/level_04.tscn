@@ -1,0 +1,38 @@
+[gd_scene load_steps=7 format=3]
+[ext_resource type="PackedScene" path="res://scenes/gameplay/level_base.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/player/player_spawn.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/objects/block.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/objects/spike.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/objects/head_bop.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/objects/finish.tscn" id="6"]
+[node name="Level04" instance=ExtResource("1")]
+[node name="PlayerSpawn" parent="." instance=ExtResource("2")]
+position = Vector2(55, 560)
+[node name="Ground" parent="." instance=ExtResource("3")]
+position = Vector2(550, 602)
+scale = Vector2(11.46, 1)
+platform_type = 0
+[node name="TightA" parent="." instance=ExtResource("3")]
+position = Vector2(180, 470)
+[node name="TightB" parent="." instance=ExtResource("3")]
+position = Vector2(330, 370)
+toggle_group = 1
+scale = Vector2(0.7, 1)
+[node name="TightA2" parent="." instance=ExtResource("3")]
+position = Vector2(480, 290)
+scale = Vector2(0.7, 1)
+[node name="TightB2" parent="." instance=ExtResource("3")]
+position = Vector2(630, 370)
+toggle_group = 1
+scale = Vector2(0.7, 1)
+[node name="SpikePermanent" parent="." instance=ExtResource("4")]
+position = Vector2(250, 576)
+[node name="SpikeToggle" parent="." instance=ExtResource("4")]
+position = Vector2(750, 576)
+spike_type = 1
+toggle_group = 1
+[node name="HeadBop" parent="." instance=ExtResource("5")]
+position = Vector2(480, 190)
+[node name="Finish" parent="." instance=ExtResource("6")]
+position = Vector2(1060, 530)
+
